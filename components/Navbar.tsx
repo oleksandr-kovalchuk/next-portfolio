@@ -17,13 +17,13 @@ export default function Navbar() {
         </h1>
         <div className="space-x-6 font-medium">
           <Link href="#about" className="hover:text-blue-600 transition">
-            Про мене
+            About
           </Link>
           <Link href="#projects" className="hover:text-blue-600 transition">
-            Проєкти
+            Projects
           </Link>
           <Link href="#contact" className="hover:text-blue-600 transition">
-            Контакти
+            Contacts
           </Link>
         </div>
       </div>

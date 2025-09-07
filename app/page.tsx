@@ -17,9 +17,9 @@ export default function Home() {
             height={200}
             className="rounded-full shadow-xl border-4 border-white"
           />
-          <h1 className="text-5xl font-extrabold">Привіт 👋 Я Саша</h1>
+          <h1 className="text-5xl font-extrabold">Hi 👋 I&apos;m Oleksandr</h1>
           <p className="max-w-xl text-lg text-gray-600">
-            Fullstack Developer • Люблю створювати сучасні сайти з гарним UI/UX
+            Fullstack Developer • I love creating modern websites with good UI/UX.
             ✨
           </p>
         </section>
@@ -28,7 +28,7 @@ export default function Home() {
       {/* PROJECTS */}
       <AnimatedSection>
         <section id="projects" className="max-w-5xl w-full space-y-12">
-          <h2 className="text-4xl font-bold text-center">Мої проєкти</h2>
+          <h2 className="text-4xl font-bold text-center">My Projects</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[1, 2, 3, 4, 5, 6].map((id) => (
               <div
@@ -45,7 +45,7 @@ export default function Home() {
                 <div className="p-6">
                   <h3 className="text-xl font-semibold">Project {id}</h3>
                   <p className="text-gray-600 mt-2">
-                    Короткий опис проєкту {id}. Використані технології: Next.js,
+                    Brief description of the project {id}. Technologies used: Next.js,
                     Tailwind, Framer Motion.
                   </p>
                 </div>
@@ -58,26 +58,26 @@ export default function Home() {
       {/* CONTACT */}
       <AnimatedSection>
         <section id="contact" className="text-center space-y-6 mb-20">
-          <h2 className="text-4xl font-bold">Контакти</h2>
+          <h2 className="text-4xl font-bold">Contacts</h2>
           <p className="text-gray-600">
-            Звʼяжіться зі мною будь-яким зручним способом:
+            Contact me in any convenient way:
           </p>
           <div className="flex justify-center space-x-6 text-lg font-medium">
             <a
-              href="mailto:youremail@gmail.com"
+              href="mailto:kov280396@gmail.com"
               className="text-blue-600 hover:underline"
             >
               Email
             </a>
             <a
-              href="https://github.com/yourgithub"
+              href="https://github.com/oleksandr-kovalchuk"
               target="_blank"
               className="hover:underline"
             >
               GitHub
             </a>
             <a
-              href="https://linkedin.com/in/yourlinkedin"
+              href="https://linkedin.com/in/oleksandr-kovalchuk-5ab0772b8"
               target="_blank"
               className="text-blue-700 hover:underline"
             >

@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Portfolio Website
 
-## Getting Started
+A modern personal portfolio website built with **Next.js App Router**,
+styled with **TailwindCSS**, and enhanced with **Framer Motion**
+animations.\
+This project showcases development skills, featured projects, and
+contact information.
 
-First, run the development server:
+🔗 **Live Demo:**
+[next-portfolio-gilt-rho.vercel.app](https://next-portfolio-gilt-rho.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- ⚡ Built with **Next.js (App Router, TypeScript)**
+- 🎨 Styled using **TailwindCSS**
+- 🎭 Smooth animations with **Framer Motion**
+- 🖼️ Optimized images via **next/image**
+- 🔤 Modern fonts powered by **next/font**
+- 🌈 Fully responsive modern design
+- 🚀 Deployed on **Vercel**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js 14+](https://nextjs.org/) -- React framework
+- [TailwindCSS](https://tailwindcss.com/) -- Utility-first CSS
+- [Framer Motion](https://www.framer.com/motion/) -- Animations
+- [Vercel](https://vercel.com/) -- Deployment & Hosting
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Getting Started
 
-## Deploy on Vercel
+1.  Clone the repository:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+    ```bash
+    git clone https://github.com/yourusername/portfolio.git
+    cd portfolio
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2.  Install dependencies:
+
+    ```bash
+    npm install
+    ```
+
+3.  Run the development server:
+
+    ```bash
+    npm run dev
+    ```
+
+4.  Open your browser at:\
+    👉 <http://localhost:3000>
+
+---
+
+✨ Built with ❤️ using **Next.js + Tailwind + Framer Motion**
